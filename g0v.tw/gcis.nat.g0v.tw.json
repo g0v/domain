@@ -3,7 +3,11 @@
         "gcis.nat.g0v.tw": [
             [
                 "CNAME",
-                "yunlin-ma-835482.middle2.me"
+                "301.ronny.tw"
+            ],
+            [
+                "TXT",
+                "301 https://g0v.hackmd.io/Htyw_GLtTSCYkVAcZpgXNA?view"
             ]
         ]
     },
