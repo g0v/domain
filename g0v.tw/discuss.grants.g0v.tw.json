@@ -2,13 +2,13 @@
     "domains": {
         "discuss.grants.g0v.tw": [
             [
-                "A",
-                "139.162.100.80"
+                "CNAME",
+                "g0v-data.github.io"
             ]
         ]
     },
-    "repository": "oooooooo",
+    "repository": "https://g0v-data.github.io/discuss.grants.g0v.tw-archive/",
     "maintainer": [
-        "oooooooo"
+        "ronnywang"
     ]
 }
