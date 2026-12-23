@@ -2,13 +2,13 @@
     "domains": {
         "grants.g0v.tw": [
             [
-                "A",
-                "139.162.100.80"
+                "CNAME",
+                "g0v.github.io"
             ]
         ]
     },
-    "repository": "oooooooo",
+    "repository": "https://github.com/g0v/grantdash",
     "maintainer": [
-        "oooooooo"
+        "ronnywang"
     ]
 }
